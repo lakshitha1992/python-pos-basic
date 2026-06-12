@@ -1,0 +1,25 @@
+<?xml version="1.0" ?>
+<Receipt>
+    <ShopName>AlpaCore Digital</ShopName>
+    <Date>2026-06-12 20:50:10</Date>
+    <Items>
+        <Item>
+            <Name>Banana</Name>
+            <Quantity>1</Quantity>
+            <UnitPrice>LKR50.00</UnitPrice>
+            <NetTotal>LKR45.00</NetTotal>
+        </Item>
+        <Item>
+            <Name>Apple</Name>
+            <Quantity>1</Quantity>
+            <UnitPrice>LKR100.00</UnitPrice>
+            <NetTotal>LKR90.00</NetTotal>
+        </Item>
+    </Items>
+    <Totals>
+        <Subtotal>LKR150.00</Subtotal>
+        <Discount>LKR15.00</Discount>
+        <GrandTotal>LKR135.00</GrandTotal>
+    </Totals>
+    <Footer>Thank you for shopping!</Footer>
+</Receipt>
